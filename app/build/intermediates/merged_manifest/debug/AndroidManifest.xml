@@ -20,8 +20,7 @@
         android:debuggable="true"
         android:extractNativeLibs="false"
         android:label="Grama-Kalyana Sports"
-        android:supportsRtl="true"
-        android:testOnly="true" >
+        android:supportsRtl="true" >
         <activity
             android:name="com.gramakalyana.sports.MainActivity"
             android:exported="true" >

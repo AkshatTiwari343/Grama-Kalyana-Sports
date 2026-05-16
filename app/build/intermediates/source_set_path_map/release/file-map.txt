@@ -1,0 +1,55 @@
+com.gramakalyana.sports.app-lifecycle-viewmodel-savedstate-2.6.2-0 C:\Users\tiwar\.gradle\caches\transforms-3\00d4a46c4b7a9cd53e5183253e82d2bb\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.gramakalyana.sports.app-ui-tooling-preview-release-1 C:\Users\tiwar\.gradle\caches\transforms-3\00f1881bc7a49adbce20f7b36c1f5f07\transformed\ui-tooling-preview-release\res
+com.gramakalyana.sports.app-core-1.12.0-2 C:\Users\tiwar\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\res
+com.gramakalyana.sports.app-lifecycle-runtime-ktx-2.6.2-3 C:\Users\tiwar\.gradle\caches\transforms-3\0b14f679eb37b18aa15f1e6f531ec92e\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.gramakalyana.sports.app-navigation-common-2.7.5-4 C:\Users\tiwar\.gradle\caches\transforms-3\1e3eec57297238743a1665761b60c2da\transformed\navigation-common-2.7.5\res
+com.gramakalyana.sports.app-navigation-compose-2.7.5-5 C:\Users\tiwar\.gradle\caches\transforms-3\231cd9d0fa66af22355fbb6228e0733b\transformed\navigation-compose-2.7.5\res
+com.gramakalyana.sports.app-core-runtime-2.2.0-6 C:\Users\tiwar\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\res
+com.gramakalyana.sports.app-ui-graphics-release-7 C:\Users\tiwar\.gradle\caches\transforms-3\2e836bd27a45b05c99c5c66699692ae0\transformed\ui-graphics-release\res
+com.gramakalyana.sports.app-savedstate-1.2.1-8 C:\Users\tiwar\.gradle\caches\transforms-3\309c05ea582d94d01c6ee988cfa77b91\transformed\savedstate-1.2.1\res
+com.gramakalyana.sports.app-customview-poolingcontainer-1.0.0-9 C:\Users\tiwar\.gradle\caches\transforms-3\33d77efa15d2e2613ac115a20b5c6307\transformed\customview-poolingcontainer-1.0.0\res
+com.gramakalyana.sports.app-material-icons-core-release-10 C:\Users\tiwar\.gradle\caches\transforms-3\35792b8c50bd68dd17184e386d47d74f\transformed\material-icons-core-release\res
+com.gramakalyana.sports.app-foundation-layout-release-11 C:\Users\tiwar\.gradle\caches\transforms-3\3881b730b8445d8f96b3f83302e0b440\transformed\foundation-layout-release\res
+com.gramakalyana.sports.app-activity-ktx-1.8.1-12 C:\Users\tiwar\.gradle\caches\transforms-3\3ca43896c01c9a09998accf5ad5b2091\transformed\activity-ktx-1.8.1\res
+com.gramakalyana.sports.app-navigation-runtime-ktx-2.7.5-13 C:\Users\tiwar\.gradle\caches\transforms-3\3ec22726ab42a2d32d84227482bd728b\transformed\navigation-runtime-ktx-2.7.5\res
+com.gramakalyana.sports.app-navigation-runtime-2.7.5-14 C:\Users\tiwar\.gradle\caches\transforms-3\42cd24b21045a72f0d7f16d70a8f0586\transformed\navigation-runtime-2.7.5\res
+com.gramakalyana.sports.app-lifecycle-runtime-2.6.2-15 C:\Users\tiwar\.gradle\caches\transforms-3\49ad2f0b5a39c70b033fa68b97339e8f\transformed\lifecycle-runtime-2.6.2\res
+com.gramakalyana.sports.app-annotation-experimental-1.3.0-16 C:\Users\tiwar\.gradle\caches\transforms-3\4bb8ee7f70c022af2367fb6ac38ea29c\transformed\annotation-experimental-1.3.0\res
+com.gramakalyana.sports.app-ui-unit-release-17 C:\Users\tiwar\.gradle\caches\transforms-3\57c3b5fc9a3c51299dec436abe1abcde\transformed\ui-unit-release\res
+com.gramakalyana.sports.app-runtime-release-18 C:\Users\tiwar\.gradle\caches\transforms-3\60472ecfab6fc442db4aad70172dfdf5\transformed\runtime-release\res
+com.gramakalyana.sports.app-sqlite-framework-2.4.0-19 C:\Users\tiwar\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\res
+com.gramakalyana.sports.app-sqlite-2.4.0-20 C:\Users\tiwar\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\res
+com.gramakalyana.sports.app-lifecycle-viewmodel-ktx-2.6.2-21 C:\Users\tiwar\.gradle\caches\transforms-3\6b750190003e962f12384fcdc1da28d1\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.gramakalyana.sports.app-room-ktx-2.6.1-22 C:\Users\tiwar\.gradle\caches\transforms-3\6b881cca6159bc416e48bf3e46349dc1\transformed\room-ktx-2.6.1\res
+com.gramakalyana.sports.app-profileinstaller-1.3.0-23 C:\Users\tiwar\.gradle\caches\transforms-3\711a527c07c5d7f146ab93115698532f\transformed\profileinstaller-1.3.0\res
+com.gramakalyana.sports.app-foundation-release-24 C:\Users\tiwar\.gradle\caches\transforms-3\71e7d6310616234a71c0b43c8e9c915f\transformed\foundation-release\res
+com.gramakalyana.sports.app-material3-1.1.2-25 C:\Users\tiwar\.gradle\caches\transforms-3\746a57b2d2f2f8e26086c184d66ebedf\transformed\material3-1.1.2\res
+com.gramakalyana.sports.app-lifecycle-process-2.6.2-26 C:\Users\tiwar\.gradle\caches\transforms-3\7b8ef13a8e577157fbc24ecffea4ccdc\transformed\lifecycle-process-2.6.2\res
+com.gramakalyana.sports.app-ui-util-release-27 C:\Users\tiwar\.gradle\caches\transforms-3\7c2c7002dd2fa79d113828c324f56926\transformed\ui-util-release\res
+com.gramakalyana.sports.app-material-ripple-release-28 C:\Users\tiwar\.gradle\caches\transforms-3\7e7edeaa79877c3ef38c21c28a9e8550\transformed\material-ripple-release\res
+com.gramakalyana.sports.app-activity-compose-1.8.1-29 C:\Users\tiwar\.gradle\caches\transforms-3\80a246bf2eb7b69931eb2beb9e3d2f8a\transformed\activity-compose-1.8.1\res
+com.gramakalyana.sports.app-lifecycle-livedata-2.6.2-30 C:\Users\tiwar\.gradle\caches\transforms-3\81c0311bf76a2c27b4694c7e769332ce\transformed\lifecycle-livedata-2.6.2\res
+com.gramakalyana.sports.app-animation-core-release-31 C:\Users\tiwar\.gradle\caches\transforms-3\837f638ab934d5ff98fb8e83d8c76bb6\transformed\animation-core-release\res
+com.gramakalyana.sports.app-runtime-saveable-release-32 C:\Users\tiwar\.gradle\caches\transforms-3\8c19fb65d7610e945877a11b4b6057e6\transformed\runtime-saveable-release\res
+com.gramakalyana.sports.app-animation-release-33 C:\Users\tiwar\.gradle\caches\transforms-3\8e4cc46ddbdf577f094185ae591707e9\transformed\animation-release\res
+com.gramakalyana.sports.app-core-ktx-1.12.0-34 C:\Users\tiwar\.gradle\caches\transforms-3\acdb17279b5f376ade4cda4554d3f1a6\transformed\core-ktx-1.12.0\res
+com.gramakalyana.sports.app-lifecycle-livedata-core-2.6.2-35 C:\Users\tiwar\.gradle\caches\transforms-3\b12d6d59e7d9ab531349a324844ac2b5\transformed\lifecycle-livedata-core-2.6.2\res
+com.gramakalyana.sports.app-glide-5.0.0-rc01-36 C:\Users\tiwar\.gradle\caches\transforms-3\b6b1725ac2704f895c5fad8442223443\transformed\glide-5.0.0-rc01\res
+com.gramakalyana.sports.app-ui-text-release-37 C:\Users\tiwar\.gradle\caches\transforms-3\b84b6816322a699ac20c507ef93555d1\transformed\ui-text-release\res
+com.gramakalyana.sports.app-lifecycle-viewmodel-compose-2.6.2-38 C:\Users\tiwar\.gradle\caches\transforms-3\ba98b0c2f574c3ff55b26cbe61bee2a3\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.gramakalyana.sports.app-ui-geometry-release-39 C:\Users\tiwar\.gradle\caches\transforms-3\bd5c9f993632cc540e855308ce66b298\transformed\ui-geometry-release\res
+com.gramakalyana.sports.app-fragment-1.6.1-40 C:\Users\tiwar\.gradle\caches\transforms-3\be9e604440573559df7b52d96dd5608a\transformed\fragment-1.6.1\res
+com.gramakalyana.sports.app-room-runtime-2.6.1-41 C:\Users\tiwar\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\res
+com.gramakalyana.sports.app-navigation-common-ktx-2.7.5-42 C:\Users\tiwar\.gradle\caches\transforms-3\c62fef213e2e590c07d905a0755a4fcb\transformed\navigation-common-ktx-2.7.5\res
+com.gramakalyana.sports.app-ui-release-43 C:\Users\tiwar\.gradle\caches\transforms-3\d7151ead860fb715268dd1e7fcd32a88\transformed\ui-release\res
+com.gramakalyana.sports.app-savedstate-ktx-1.2.1-44 C:\Users\tiwar\.gradle\caches\transforms-3\e212d6daf7437ae4cee342febb5553a2\transformed\savedstate-ktx-1.2.1\res
+com.gramakalyana.sports.app-activity-1.8.1-45 C:\Users\tiwar\.gradle\caches\transforms-3\e2980a8eeafbe87548cc538e257bfff3\transformed\activity-1.8.1\res
+com.gramakalyana.sports.app-lifecycle-viewmodel-2.6.2-46 C:\Users\tiwar\.gradle\caches\transforms-3\ef2a207670b7ea5419cf9436666204a7\transformed\lifecycle-viewmodel-2.6.2\res
+com.gramakalyana.sports.app-emoji2-1.4.0-47 C:\Users\tiwar\.gradle\caches\transforms-3\f7d9aa43faef085969bbf2dcba7942d0\transformed\emoji2-1.4.0\res
+com.gramakalyana.sports.app-startup-runtime-1.1.1-48 C:\Users\tiwar\.gradle\caches\transforms-3\f8cb9787eceb83514347ac70f11d88ce\transformed\startup-runtime-1.1.1\res
+com.gramakalyana.sports.app-resValues-49 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\build\generated\res\resValues\release
+com.gramakalyana.sports.app-packageReleaseResources-50 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.gramakalyana.sports.app-packageReleaseResources-51 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.gramakalyana.sports.app-merged_res-52 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\build\intermediates\merged_res\release
+com.gramakalyana.sports.app-main-53 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\src\main\res
+com.gramakalyana.sports.app-release-54 C:\Users\tiwar\OneDrive\Desktop\Internship Project\app\src\release\res
